@@ -1,5 +1,5 @@
 # 1. Start from a small, official Python image (same Python version as your laptop)
-FROM python:3.12-slim
+FROM python:3.15-slim
 
 # Install the latest security fixes for the operating system
 RUN apt-get update \
